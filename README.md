@@ -1,48 +1,48 @@
 # Mini Golf Courses in the US and Canada — open dataset
 
-**1,242 mini golf courses** across 62 US states, Canadian provinces and territories (DC included), exported from the live directory **[Putt Spots](https://puttspots.com)**. Free to download as CSV and GeoJSON under the [ODbL 1.0](LICENSE). Data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
+**1,260 mini golf courses** across 62 US states, Canadian provinces and territories (DC included), exported from the live directory **[Putt Spots](https://puttspots.com)**. Free to download as CSV and GeoJSON under the [ODbL 1.0](LICENSE). Data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
 
 - 🌐 Browse it on the site: **[puttspots.com](https://puttspots.com)**, with a page for every listing and a city page for every city with 3+ listings
-- 📄 [`puttspots.csv`](puttspots.csv): one row per place (1,242 rows)
+- 📄 [`puttspots.csv`](puttspots.csv): one row per place (1,260 rows)
 - 🗺️ [`puttspots.geojson`](puttspots.geojson): the same rows as GeoJSON points (WGS84)
-- 🔄 Snapshot date: 2026-12-08
+- 🔄 Snapshot date: 2026-12-14
 
 ## What's in it
 
-This dataset lists miniature golf (mini golf, putt-putt, adventure golf) courses in the United States (1,100 rows) and Canada (142 rows). Every row links to its page on [Putt Spots](https://puttspots.com) (`listing_url`), its city page where one exists (`city_url`), and its source element on OpenStreetMap (`osm_url`).
+This dataset lists miniature golf (mini golf, putt-putt, adventure golf) courses in the United States (1,119 rows) and Canada (141 rows). Every row links to its page on [Putt Spots](https://puttspots.com) (`listing_url`), its city page where one exists (`city_url`), and its source element on OpenStreetMap (`osm_url`).
 
 ### Categories
 
 | category | meaning | rows |
 |---|---|---|
-| `miniature_golf` | miniature golf course | 1,242 |
+| `miniature_golf` | miniature golf course | 1,260 |
 
 ### Columns
 
 | column | description | non-empty rows |
 |---|---|---|
-| `id` | Stable identifier: the OpenStreetMap element (`node/123`, `way/123`, `relation/123`) | 1,242 |
-| `name` | Place name as tagged in OpenStreetMap | 1,242 |
-| `category` | Type of place (see categories below) | 1,242 |
-| `address` | Formatted street address, when tagged | 396 |
-| `postcode` | ZIP or postal code, when tagged | 340 |
-| `city` | City or town the listing is filed under on the site | 1,242 |
-| `state` | US state or Canadian province/territory | 1,242 |
-| `state_code` | Two-letter state/province code | 1,242 |
-| `country` | `US` or `CA` | 1,242 |
-| `lat` | Latitude (WGS84) | 1,242 |
-| `lon` | Longitude (WGS84) | 1,242 |
-| `website` | Website, when tagged | 287 |
-| `phone` | Phone number, when tagged | 176 |
-| `opening_hours` | Opening hours in OSM `opening_hours` syntax, when tagged | 154 |
-| `fee` | OSM `fee` tag | 175 |
-| `charge` | OSM `charge` tag (price text) | 37 |
-| `amenities` | Amenities derived from OSM tags (semicolon-separated) | 48 |
-| `osm_type` | OSM element type | 1,242 |
-| `osm_id` | OSM element id | 1,242 |
-| `osm_url` | Link to the element on openstreetmap.org | 1,242 |
-| `listing_url` | The listing's page on the directory site | 1,242 |
-| `city_url` | The city page on the directory site (cities with 3+ listings have their own page) | 221 |
+| `id` | Stable identifier: the OpenStreetMap element (`node/123`, `way/123`, `relation/123`) | 1,260 |
+| `name` | Place name as tagged in OpenStreetMap | 1,260 |
+| `category` | Type of place (see categories below) | 1,260 |
+| `address` | Formatted street address, when tagged | 406 |
+| `postcode` | ZIP or postal code, when tagged | 349 |
+| `city` | City or town the listing is filed under on the site | 1,260 |
+| `state` | US state or Canadian province/territory | 1,260 |
+| `state_code` | Two-letter state/province code | 1,260 |
+| `country` | `US` or `CA` | 1,260 |
+| `lat` | Latitude (WGS84) | 1,260 |
+| `lon` | Longitude (WGS84) | 1,260 |
+| `website` | Website, when tagged | 291 |
+| `phone` | Phone number, when tagged | 180 |
+| `opening_hours` | Opening hours in OSM `opening_hours` syntax, when tagged | 161 |
+| `fee` | OSM `fee` tag | 183 |
+| `charge` | OSM `charge` tag (price text) | 38 |
+| `amenities` | Amenities derived from OSM tags (semicolon-separated) | 51 |
+| `osm_type` | OSM element type | 1,260 |
+| `osm_id` | OSM element id | 1,260 |
+| `osm_url` | Link to the element on openstreetmap.org | 1,260 |
+| `listing_url` | The listing's page on the directory site | 1,260 |
+| `city_url` | The city page on the directory site (cities with 3+ listings have their own page) | 222 |
 
 Empty cells mean the tag isn't present in OpenStreetMap yet. Multi-value fields are semicolon-separated in the CSV and plain values in the GeoJSON.
 
@@ -52,9 +52,9 @@ Empty cells mean the tag isn't present in OpenStreetMap yet. Multi-value fields 
 - [Ocean City, Maryland](https://puttspots.com/maryland/ocean-city/) (13 listings)
 - [Orlando, Florida](https://puttspots.com/florida/orlando/) (10 listings)
 - [Branson, Missouri](https://puttspots.com/missouri/branson/) (10 listings)
-- [New York, New York](https://puttspots.com/new-york/new-york/) (10 listings)
+- [Ocean City, New Jersey](https://puttspots.com/new-jersey/ocean-city/) (9 listings)
+- [New York, New York](https://puttspots.com/new-york/new-york/) (9 listings)
 - [Chicago, Illinois](https://puttspots.com/illinois/chicago/) (7 listings)
-- [Ocean City, New Jersey](https://puttspots.com/new-jersey/ocean-city/) (7 listings)
 - [North Myrtle Beach, South Carolina](https://puttspots.com/south-carolina/north-myrtle-beach/) (7 listings)
 - [Ottawa, Ontario](https://puttspots.com/ontario/ottawa/) (6 listings)
 - [Panama City Beach, Florida](https://puttspots.com/florida/panama-city-beach/) (6 listings)
@@ -90,7 +90,7 @@ We'd also appreciate a link to [Putt Spots](https://puttspots.com).
 
 ## Citation
 
-> Putt Spots (2026). *Mini Golf Courses in the US and Canada* [Data set]. Snapshot 2026-12-08. https://puttspots.com — https://github.com/obaid/puttspots-dataset. Data © OpenStreetMap contributors, ODbL 1.0.
+> Putt Spots (2026). *Mini Golf Courses in the US and Canada* [Data set]. Snapshot 2026-12-14. https://puttspots.com — https://github.com/obaid/puttspots-dataset. Data © OpenStreetMap contributors, ODbL 1.0.
 
 ```bibtex
 @misc{puttspots_dataset_2026,
@@ -98,6 +98,6 @@ We'd also appreciate a link to [Putt Spots](https://puttspots.com).
   author       = {Putt Spots},
   year         = {2026},
   howpublished = {\url{https://github.com/obaid/puttspots-dataset}},
-  note         = {Snapshot 2026-12-08. Derived from OpenStreetMap, © OpenStreetMap contributors, ODbL 1.0. https://puttspots.com}
+  note         = {Snapshot 2026-12-14. Derived from OpenStreetMap, © OpenStreetMap contributors, ODbL 1.0. https://puttspots.com}
 }
 ```
